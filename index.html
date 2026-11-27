@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para mi Brujita ✨</title>
+  <!-- Tipografías: serif elegante + manuscrita (necesitan internet; hay alternativas de respaldo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Capas de fondo: nieve y corazones flotantes (las rellena script.js) -->
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="floaters" id="floaters" aria-hidden="true"></div>
+  <div class="burst" id="burst" aria-hidden="true"></div>
+
+  <main>
+    <!-- PANTALLA 1: LA INVITACIÓN -->
+    <section class="screen active" id="invitacion" aria-labelledby="titulo-inv">
+      <svg class="tree" viewBox="0 0 200 270" role="img" aria-label="Árbol de Navidad con luces">
+        <defs>
+          <linearGradient id="verde" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1d5a45"/><stop offset="1" stop-color="#0c2f27"/>
+          </linearGradient>
+        </defs>
+        <polygon points="100,18 148,98 52,98" fill="url(#verde)"/>
+        <polygon points="100,62 162,152 38,152" fill="url(#verde)"/>
+        <polygon points="100,108 176,214 24,214" fill="url(#verde)"/>
+        <rect x="90" y="214" width="20" height="30" rx="2" fill="#3a2418"/>
+        <path d="M100 2l4 10 10 1-8 7 3 10-9-6-9 6 3-10-8-7 10-1z" fill="#f2c46d" class="tree-star"/>
+        <g id="luces"></g>
+      </svg>
+
+      <article class="card">
+        <p class="hand">Para mi Brujita ✨</p>
+        <h1 id="titulo-inv">¿Te gustaría acompañarme a una noche mágica de Navidad?</h1>
+        <p class="lead">Luces de Navidad, paseos juntos, chocolate calentito y algún que otro churro... ❤️</p>
+        <p class="sub">Celebrando nuestros 2 meses juntos.</p>
+        <div class="actions">
+          <button class="btn btn-yes" id="btn-si" type="button">¡SÍ, CLARO! ❤️</button>
+          <!-- Botón "No": sin ningún manejador ni acción, a propósito -->
+          <button class="btn btn-no" type="button">No...</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- PANTALLA 2: RESPUESTA AFIRMATIVA -->
+    <section class="screen" id="respuesta" aria-labelledby="titulo-si" aria-live="polite">
+      <div class="heart-beat" aria-hidden="true">❤</div>
+      <h2 class="hand big" id="titulo-si"><span class="tw" data-text="¡Sabía que dirías que sí, Brujita! ❤️"></span></h2>
+      <p class="line"><span class="tw" data-text="Entonces tenemos una cita..."></span></p>
+      <p class="line serif-i"><span class="tw" data-text="Una noche de luces, chocolate caliente y tú."></span></p>
+      <p class="small"><span class="tw" data-text="Y qué suerte la mía poder celebrar estos dos meses contigo."></span></p>
+
+      <article class="card plan reveal">
+        <h3>🎄 Una noche de Navidad en Madrid</h3>
+        <ul>
+          <li>Pasear entre las luces de Navidad.</li>
+          <li>Descubrir juntos el mercadillo de Plaza Mayor.</li>
+          <li>Terminar con chocolate caliente, churros y porras.</li>
+          <li>Y, sobre todo, disfrutar de una noche juntos.</li>
+        </ul>
+        <p class="fecha">Sábado, 28 de noviembre</p>
+        <!-- Decoración tipo cuenta atrás (no es una cuenta atrás real) -->
+        <div class="garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </article>
+
+      <button class="btn btn-ghost reveal" id="btn-volver" type="button">Volver a ver nuestra invitación</button>
+    </section>
+  </main>
+
+  <footer>Hecho con cariño para mi Brujita ❤️</footer>
+  <script src="script.js"></script>
+</body>
+</html>
